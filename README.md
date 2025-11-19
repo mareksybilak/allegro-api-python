@@ -326,7 +326,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - [Official Allegro API Documentation](https://developer.allegro.pl/)
 - [Library Documentation](https://allegro-api-python.readthedocs.io)
 - [PyPI Package](https://pypi.org/project/allegro-api/)
-- [GitHub Repository](https://github.com/yourusername/allegro-api-python)
+- [GitHub Repository](https://github.com/mareksybilak/allegro-api-python)
 - [Changelog](CHANGELOG.md)
 - [Contributing Guidelines](CONTRIBUTING.md)
 
@@ -334,7 +334,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 For API-related issues, please check the [official Allegro API documentation](https://developer.allegro.pl/).
 
-For library-specific issues, please [open an issue on GitHub](https://github.com/yourusername/allegro-api-python/issues).
+For library-specific issues, please [open an issue on GitHub](https://github.com/mareksybilak/allegro-api-python/issues).
 
 ## Author
 

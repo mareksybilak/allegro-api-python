@@ -50,11 +50,11 @@ classifiers = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/yourusername/allegro-api-python"
-"Bug Tracker" = "https://github.com/yourusername/allegro-api-python/issues"
+"Homepage" = "https://github.com/mareksybilak/allegro-api-python"
+"Bug Tracker" = "https://github.com/mareksybilak/allegro-api-python/issues"
 "Documentation" = "https://allegro-api-python.readthedocs.io"
-"Source Code" = "https://github.com/yourusername/allegro-api-python"
-"Changelog" = "https://github.com/yourusername/allegro-api-python/blob/main/CHANGELOG.md"
+"Source Code" = "https://github.com/mareksybilak/allegro-api-python"
+"Changelog" = "https://github.com/mareksybilak/allegro-api-python/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 dev = [
